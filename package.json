@@ -1,0 +1,20 @@
+{
+  "name": "iportfolio-1.0.0",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Surya132383/Surya-Portfolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Surya132383/Surya-Portfolio/issues"
+  },
+  "homepage": "https://github.com/Surya132383/Surya-Portfolio#readme",
+  "description": ""
+}
